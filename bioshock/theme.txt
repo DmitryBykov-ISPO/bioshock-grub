@@ -1,0 +1,67 @@
+# BioShock GRUB Theme
+# Inspired by 2K Games' BioShock visual style (Rapture art-deco)
+# Palette: turquoise #26A69A, gold #D4AF37, deep navy #0A1A2A, cream #E8DCC4
+
+# ==== Background ====
+# This filename is set by install.sh based on detected screen resolution.
+desktop-image: "background.jpg"
+desktop-color: "#0A1A2A"
+
+# ==== Top title (small, classy) ====
+title-text: ""
+title-font: "DejaVu Sans Bold 18"
+title-color: "#26A69A"
+
+# ==== Boot menu (centered, lower half so wallpaper art stays visible above) ====
++ boot_menu {
+    left = 50%-360
+    top = 50%
+    width = 720
+    height = 45%
+
+    item_font = "DejaVu Sans Bold 18"
+    item_color = "#D4C8AC"
+    selected_item_font = "DejaVu Sans Bold 18"
+    selected_item_color = "#D4AF37"
+
+    icon_width = 44
+    icon_height = 44
+    item_icon_space = 16
+
+    item_height = 56
+    item_padding = 8
+    item_spacing = 4
+
+    # Selected-item background uses 9-patch from select_*.png
+    selected_item_pixmap_style = "select_*.png"
+
+    # Scrollbar (rarely visible — usually only 3-4 entries)
+    scrollbar = false
+}
+
+# ==== Boot prompt (the line "Press Enter to boot...") ====
++ label {
+    top = 100%-90
+    left = 0
+    width = 100%
+    align = "center"
+    color = "#E8DCC4"
+    font = "DejaVu Sans 14"
+    text = "@KEYMAP_SHORT@"
+}
+
+# ==== Countdown progress bar ====
++ progress_bar {
+    id = "__timeout__"
+    left = 50%-200
+    top = 100%-50
+    width = 400
+    height = 18
+    show_text = true
+    font = "DejaVu Sans 12"
+    text_color = "#E8DCC4"
+    fg_color = "#26A69A"
+    bg_color = "#0A1A2A"
+    border_color = "#D4AF37"
+    text = "@TIMEOUT_NOTIFICATION_LONG@"
+}

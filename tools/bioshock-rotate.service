@@ -1,0 +1,10 @@
+[Unit]
+Description=Rotate BioShock GRUB background (next boot)
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/bioshock-rotate.sh
+
+[Install]
+WantedBy=multi-user.target

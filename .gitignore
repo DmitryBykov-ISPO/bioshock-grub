@@ -1,0 +1,19 @@
+# Original full-resolution downloads (we ship resized JPEGs only)
+/originals/
+
+# Windows-only build helpers (PowerShell)
+/tools/make-icons.ps1
+
+# Workflow scratch (wallhaven harvest, keeper lists)
+/tools/keepers.txt
+/tools/wallhaven_ids.txt
+/tools/wallhaven_ids.txt.json
+/tools/wallhaven_ids.txt.api.json
+
+# Empty fonts dir (we use system fonts)
+/bioshock/fonts/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
